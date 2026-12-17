@@ -1,0 +1,28 @@
+#searchForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+#weather {
+  position: relative;
+  width: fit-content;
+}
+
+#weather:hover {
+  cursor: pointer;
+}
+
+#weather:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 110%;
+  left: 0;
+  background: rgb(141, 164, 228);
+  color: rgb(39, 4, 25);
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+}

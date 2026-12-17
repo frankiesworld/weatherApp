@@ -7,9 +7,17 @@
     <title>weather</title>
   </head>
   <body>
-    <label for="search">Search</label>
-    <input type="text" id="search" />
-    <button>weather</button>
-    <div id="weather"></div>
+    <form id="searchForm">
+      <h1>HowsItFeeling</h1>
+      <label for="search">Name a place</label>
+      <input type="text" id="search" />
+      <button type="submit">Search</button>
+    </form>
+    <div class="container">
+      <h1 id="location"></h1>
+      <p id="time"></p>
+      <p id="weather"></p>
+      <p id="conditions"></p>
+    </div>
   </body>
 </html>
