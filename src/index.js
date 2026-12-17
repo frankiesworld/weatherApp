@@ -2,6 +2,7 @@ import "./styles.css";
 
 const form = document.querySelector("#searchForm");
 const search = document.querySelector("#search");
+const content = document.querySelector("#content");
 
 form.addEventListener("submit", function (e) {
   e.preventDefault();
@@ -9,7 +10,6 @@ form.addEventListener("submit", function (e) {
   const location = document.querySelector("#location");
   const conditions = document.querySelector("#conditions");
   const time = document.querySelector("#time");
-
   const input = search.value;
 
   async function getWeather() {
@@ -47,8 +47,13 @@ form.addEventListener("submit", function (e) {
         timeZone: weatherData.timezone,
       });
 
+      const icon = weatherData.currentConditions.icon;
+      const weatherIcon = document.querySelector("#weatherIcon");
+      weatherIcon.src = `https://raw.githubusercontent.com/visualcrossing/WeatherIcons/main/PNG/1st%20Set%20-%20Monochrome/${icon}.png`;
+
       conditions.textContent = `Conditions: ${weatherData.description}`;
       location.textContent = `${weatherData.resolvedAddress}`;
+      content.style.display = "flex";
     } catch (error) {
       console.error(error);
     }

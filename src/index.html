@@ -4,20 +4,43 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script type="module" src="./index.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Amatic+SC:wght@400;700&family=Chewy&family=Faustina:ital,wght@0,300..800;1,300..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&family=Tilt+Neon&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <title>weather</title>
   </head>
   <body>
     <form id="searchForm">
-      <h1>HowsItFeeling</h1>
-      <label for="search">Name a place</label>
-      <input type="text" id="search" />
-      <button type="submit">Search</button>
+      <h1 id="title">HowsItFeeling</h1>
+      <label for="search"></label>
+      <span>
+        <input type="text" id="search" placeholder="search for a city" />
+        <button type="submit">
+          <i
+            class="fa-solid fa-magnifying-glass-location fa-float fa-2xl fa-width-auto"
+            style="color: rgb(233, 222, 238)"
+          ></i>
+        </button>
+      </span>
     </form>
-    <div class="container">
-      <h1 id="location"></h1>
-      <p id="time"></p>
-      <p id="weather"></p>
-      <p id="conditions"></p>
+    <div id="content">
+      <div class="container">
+        <h1 id="location"></h1>
+        <p id="time"></p>
+        <p id="weather"></p>
+        <img id="weatherIcon" alt="" width="80" />
+        <p id="conditions"></p>
+      </div>
     </div>
   </body>
 </html>
