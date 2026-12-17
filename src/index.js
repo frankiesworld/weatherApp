@@ -53,6 +53,7 @@ form.addEventListener("submit", function (e) {
 
       conditions.textContent = `Conditions: ${weatherData.description}`;
       location.textContent = `${weatherData.resolvedAddress}`;
+      form.classList.add("searched");
       content.style.display = "flex";
     } catch (error) {
       console.error(error);
